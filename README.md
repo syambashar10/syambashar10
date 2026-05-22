@@ -61,18 +61,6 @@ I am especially interested in building systems that combine strong data processi
 
 ---
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syambashar10&show_icons=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syambashar10&layout=compact&hide_border=true" />
-</p>
-
----
-
 ## Contact
 
 I am open to learning, collaboration, research opportunities, and practical AI/data projects.
