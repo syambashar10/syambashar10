@@ -34,22 +34,29 @@ I have experience working with healthcare AI, recruitment intelligence, SQL-base
 
 ---
 
-## Technical skills
+**Programming and databases**  
+Python, SQL, Java, MongoDB, ChromaDB
 
-**Languages**  
-Python, SQL, Java
+**Data analysis and business intelligence**  
+Pandas, NumPy, Excel, Power BI, data cleaning, exploratory data analysis, dashboarding, data visualization, reporting, data storytelling
 
-**Data analysis and visualization**  
-Pandas, NumPy, Excel, Power BI, Matplotlib, Seaborn, dashboarding, data storytelling
+**Machine learning and statistical modeling**  
+Scikit-learn, XGBoost, classification, regression, predictive modeling, feature engineering, model evaluation, statistical analysis, hypothesis testing, A/B testing
 
-**Machine learning and AI**  
-Scikit-learn, TensorFlow, PyTorch, XGBoost, predictive modeling, feature engineering, model evaluation, statistical analysis
+**Deep learning and AI**  
+TensorFlow, PyTorch, neural networks, CNNs, model training, experimentation, applied AI research
 
-**NLP and LLMs**  
-Natural language processing, LLM workflows, prompt design, TF-IDF, Sentence Transformers, semantic retrieval, text classification
+**NLP and LLM systems**  
+Natural language processing, LLM workflows, prompt design, semantic search, TF-IDF, Sentence Transformers, text classification, retrieval-based systems, local LLMs, Ollama
 
-**Development tools**  
-Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Streamlit, Ollama
+**Healthcare AI and decision support**  
+Clinical text processing, referral classification, risk prediction, explainability, evaluation reporting, AI-assisted decision support
+
+**Geospatial and dataset workflows**  
+Image datasets, annotations, polygons, bounding boxes, preprocessing, dataset validation, data layer preparation
+
+**Development and workflow tools**  
+Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Streamlit, Linux
 
 ---
 
