@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohamed Soad Bin Bashar</h1>
+<h1 align="center">Hi, I'm Mohd. Soad Bin Bashar</h1>
 
 <p align="center">
   Data Science and Artificial Intelligence undergraduate based in Doha, Qatar.
