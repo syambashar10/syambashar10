@@ -25,12 +25,14 @@ I have experience working with healthcare AI, recruitment intelligence, SQL-base
 
 ## Areas I work with
 
-- Data analysis, data cleaning, exploratory analysis, and reporting
-- Machine learning for classification, regression, prediction, and evaluation
-- NLP, text processing, semantic search, and LLM-based workflows
-- Business intelligence dashboards and data storytelling
-- Healthcare AI research and decision support systems
-- Python automation, reproducible experiments, and technical documentation
+- Data analytics, dashboarding, and business intelligence
+- Machine learning, statistical modeling, and predictive systems
+- NLP, semantic search, LLM workflows, and retrieval-based applications
+- LLM benchmarking, prompt evaluation, structured output parsing, and error analysis
+- Healthcare AI, clinical text processing, and decision support systems
+- Dataset preprocessing, annotation handling, and geospatial data workflows
+- Explainability, model evaluation, retrieval attribution, and research-focused experimentation
+- Python automation, reproducible workflows, and clean technical documentation
 
 ---
 
@@ -62,9 +64,11 @@ Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Streamlit, Linux
 
 ## Current focus
 
-I am currently strengthening my skills in applied machine learning, LLM systems, data-driven decision support, and clean end-to-end project development.
+I am currently working on applied AI and benchmarking-focused projects, including LLM evaluation, prompt strategy comparison, dataset preprocessing, annotation handling, and model performance analysis.
 
-I am especially interested in building systems that combine strong data processing, reliable model evaluation, and clear outputs that people can actually use.
+My current work includes building and improving workflows for evaluating AI systems more reliably, with a focus on structured outputs, error analysis, explainability, retrieval attribution, and reproducible experimentation.
+
+I am especially interested in systems that combine strong data processing, reliable evaluation, and clear outputs that can be understood and used in real-world settings.
 
 ---
 
