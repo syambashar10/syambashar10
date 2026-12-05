@@ -62,6 +62,15 @@ Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Streamlit, Linux
 
 ---
 
+## Featured interactive projects
+
+| Project | Demonstration | Technical evidence |
+|---|---|---|
+| Handover Risk Intelligence | [Open app](https://syambashar10.github.io/projects/handover-risk/) | [Training, evaluation, FastAPI and tests](https://github.com/syambashar10/syambashar10.github.io/tree/main/projects/handover-risk) |
+| Revenue Leakage Observatory | [Open dashboard](https://syambashar10.github.io/projects/revenue-intelligence/) | [SQL warehouse, analytics marts, reconciliation and tests](https://github.com/syambashar10/syambashar10.github.io/tree/main/projects/revenue-intelligence) |
+
+Both use synthetic data and AI-assisted development. [Explore both applications](https://syambashar10.github.io/projects/). [Verification workflow](https://github.com/syambashar10/syambashar10.github.io/actions/workflows/portfolio-projects.yml).
+
 ## Selected portfolio
 
 | Area | Projects |
