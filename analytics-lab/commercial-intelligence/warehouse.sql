@@ -1,0 +1,12 @@
+CREATE TABLE customer(customer_id INTEGER PRIMARY KEY,channel TEXT NOT NULL);
+CREATE TABLE orders(order_id INTEGER PRIMARY KEY,customer_id INTEGER REFERENCES customer,order_date TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN('complete','cancelled')));
+CREATE TABLE item(order_id INTEGER REFERENCES orders,line_no INTEGER,category TEXT NOT NULL,quantity INTEGER CHECK(quantity>0),unit_cents INTEGER CHECK(unit_cents>=0),PRIMARY KEY(order_id,line_no));
+CREATE TABLE payment(payment_id INTEGER PRIMARY KEY,order_id INTEGER REFERENCES orders,kind TEXT CHECK(kind IN('capture','refund')),amount_cents INTEGER CHECK(amount_cents>=0));
+WITH RECURSIVE n(i) AS(SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i<1500) INSERT INTO customer SELECT i,CASE i%3 WHEN 0 THEN 'Web' WHEN 1 THEN 'Store' ELSE 'Partner' END FROM n;
+WITH RECURSIVE n(i) AS(SELECT 1 UNION ALL SELECT i+1 FROM n WHERE i<10000) INSERT INTO orders SELECT i,1+(i*37)%1500,date('2025-01-01',printf('+%d days',(i*17)%730)),CASE WHEN i%23=0 THEN 'cancelled' ELSE 'complete' END FROM n;
+INSERT INTO item SELECT order_id,1,CASE order_id%3 WHEN 0 THEN 'Equipment' WHEN 1 THEN 'Accessories' ELSE 'Services' END,1+order_id%4,2500+order_id%100*100 FROM orders;
+INSERT INTO item SELECT order_id,2,'Accessories',1+order_id%2,1000+order_id%10*100 FROM orders WHERE order_id%3=0;
+INSERT INTO payment SELECT order_id*10,order_id,'capture',SUM(quantity*unit_cents) FROM item JOIN orders USING(order_id) WHERE status='complete' GROUP BY order_id;
+INSERT INTO payment SELECT order_id*10+1,order_id,'refund',500 FROM orders WHERE status='complete' AND order_id%11=0;
+CREATE INDEX ix_orders_customer_date ON orders(customer_id,order_date);
+CREATE INDEX ix_payment_order ON payment(order_id);

@@ -1,21 +1,21 @@
 <h1 align="center">Hi, I'm Mohd. Soad Bin Bashar</h1>
 
 <p align="center">
-  Data Science and Artificial Intelligence undergraduate based in Doha, Qatar.
+  Data Science and Artificial Intelligence graduate based in Doha, Qatar.
   <br>
   I work across data analytics, machine learning, NLP, LLMs, and applied AI systems.
 </p>
 
 <p align="center">
   <a href="mailto:basharsoad@gmail.com">Email</a> ·
-  <a href="YOUR_LINKEDIN_URL_HERE">https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/</a>
+  <a href="https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/">https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/</a>
 </p>
 
 ---
 
 ## About me
 
-I am a Data Science and Artificial Intelligence student at the University of Doha for Science and Technology.
+I hold a B.Sc. in Data Science and Artificial Intelligence from the University of Doha for Science and Technology (May 2026).
 
 My work focuses on turning data into useful systems, whether through analytics dashboards, machine learning models, NLP pipelines, or AI-assisted decision support tools. I enjoy building projects that are practical, understandable, and grounded in real use cases.
 
@@ -61,6 +61,15 @@ Image datasets, annotations, polygons, bounding boxes, preprocessing, dataset va
 Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Streamlit, Linux
 
 ---
+
+## Selected portfolio
+
+| Area | Projects |
+|---|---|
+| Applied AI | [SmartHire AI](https://github.com/syambashar10/SmartHire-AI) · [HybridRAG Complaint Intelligence](https://github.com/syambashar10/hybridrag-complaint-intelligence) |
+| Data engineering | [DisasterBench](https://github.com/syambashar10/disaster-remote-sensing-benchmarking) · [Annotation Toolkit](https://github.com/syambashar10/disaster-dataset-annotation-toolkit) |
+| SQL & BI | [Analytics Engineering Lab](analytics-lab/) — event readiness, healthcare flow, commercial intelligence (synthetic case studies) |
+| Portfolio | [Project case studies and experience](https://syambashar10.github.io/) |
 
 ## Current focus
 
